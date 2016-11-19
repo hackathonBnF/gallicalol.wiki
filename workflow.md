@@ -1,0 +1,4 @@
+- home : interface de visualisation de l'activité générale
+- chercher : naviguer dans les images extraites de gallica
+- créer : rajouter un calque de texte sur une image
+- partager : télécharger l'image ou la partager sur twitter
